@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shankar Choudhari (@theautom8guy)
 
-<!--
-**theautom8guy-prog/theautom8guy-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical AI automation workflows using **n8n** and AI agents to cut down repetitive manual work — things like data syncing, web scraping, and lead follow-ups.
 
-Here are some ideas to get you started:
+## What I Work With
+- **Automation:** n8n (self-hosted on Docker), Webhooks, REST APIs
+- **Data & CMS:** Google Sheets, WordPress (ACF), JavaScript (Code Nodes)
+- **Focus:** Simple, reliable systems for agencies and growing online businesses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Workflow
+- [n8n-wordpress-acf-automation](https://github.com/theautom8guy-prog/n8n-wordpress-acf-automation) — Two n8n workflows for pushing mobile specs into WordPress ACF and syncing scraped prices/status into Google Sheets.
+
+## Connect
+- **Instagram:** https://www.instagram.com/theautom8guy?bqrl=MTkzYTI5NXptOGN6Nw==
+- **LinkedIn:** (https://www.linkedin.com/in/shankar-choudhary-theautom8guy)
+- **Email:** theautom8guy@gmail.com
